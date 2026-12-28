@@ -25,6 +25,12 @@
     border: 3px solid var(--colorViolet);
 }
 
+.menu-logo {
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background: url(/казик.webp);
+}
 .menu_btn {
     margin-top: 15px;
     width: 200px;
