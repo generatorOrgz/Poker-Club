@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --colorWhite: rgb(255, 255, 255);
+    --colorRed: #c92a2a;
+    --colorVioletLite: rgb(255, 92, 92);
+    --colorVioletDarck: #7a1219;
+    --colorBlack: rgb(16, 16, 16);
+    --colorForBox: #191919;
+    --colorVioletLightGradientLeftRight: linear-gradient(145deg, #2b090c, #9e1b24, #0d0d10);
+    --colorPinkGradientTopBottom: linear-gradient(0deg, #4a0e14, #a61c26 56.52%, #e03131);
+    --colorVioletGradientLeftRight: linear-gradient(90deg, rgba(16, 16, 16, 1) 0%, rgba(166, 28, 38, 1) 100%);
+    --colorVioletGradientRightLeft: linear-gradient(90deg, #b91c1c 0%, rgba(18, 18, 22, 1) 100%);
+    --colorVioletGradientTopBottom: linear-gradient(180deg, rgba(18, 18, 22, 1) 40%, rgba(166, 28, 38, 0.35) 100%);
+    --colorVioletGradientBottomTop: linear-gradient(180deg, rgba(166, 28, 38, 0.35) 0%, rgba(18, 18, 22, 1) 60%);
+    --colorBlueGradientLeftRight: linear-gradient(125deg, #121216 -2.09%, #5c1118 19.09%, #c92a2a 59.1%, #260b0e 89.18%, #101014 114.49%);
+    --sizeLink: 18px;
+    --borderRadiusMain: 14px;
+}
+
+h1, h2, h3, h4, p, span, div, a, button {
+    color: var(--colorWhite);
+}
+
+a {
+    transition: color 0.4s ease-in-out;
+} 
+  
+h2 {
+    font-size: 28px;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.section {
+    width: 100%;
+    padding: 0 5%;
+}
+
+a:hover {
+    color: var(--colorVioletLite)
+}
+
+
+.text_red {
+    color: var(--colorRed);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+.content {
+    background: var(--colorVioletGradientBottomTop);
+    padding: 5%;
+}
+
+.nav-container {
+    width: 60%;
+    height: 100%;
+    margin: 0 auto;
+    border-radius: 10px;
+    background: black;
+    border: 1px solid var(--colorVioletDarck);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10%;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 11px 18px;
+    background: #c9a227;
+    color: #101820;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #e2c45e;
+}
+
+.nav-button {
+    background: #263b47;
+    color: #f1f5f9;
+}
+
+.nav-button.active {
+    background: #c9a227;
+    color: #101820;
+}
+
+.container {
+    width: 60%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    display: none;
+    background: var(--colorVioletGradientTopBottom);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.section.active {
+    display: block;
+}
+
+.section h2 {
+    margin-bottom: 22px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    min-width: 170px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #526875;
+    background: #101820;
+    color: white;
+}
+
+input:focus {
+    outline: 2px solid #c9a227;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    margin-top: 10px;
+    background: grey;
+    border-radius: 7px;
+    border-left: 3px solid var(--colorVioletDarck);
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px;
+    margin-top: 15px;
+
+    background: linear-gradient(135deg, #191919, #292020);
+    border: 1px solid #4a171b;
+    border-left: 4px solid #c92a2a;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.item:hover {
+    background: linear-gradient(135deg, #242020, #351719);
+    border-color: #c92a2a;
+    transform: translateY(-2px);
+}
+
+.item p {
+    line-height: 1.7;
+}
+
+.item button {
+    padding: 9px 16px;
+    border-radius: 7px;
+}
+
+.notification {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    max-width: 350px;
+    padding: 15px 20px;
+    border-radius: 7px;
+    background: #c9a227;
+    color: #101820;
+    font-weight: bold;
+}
+
+.notification.show {
+    display: block;
+}

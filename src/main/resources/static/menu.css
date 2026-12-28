@@ -1,0 +1,53 @@
+.menu_section {
+    height: 600px;
+    width: 100%;
+    background: var(--colorVioletGradientTopBottom);
+}
+
+.menu_container {
+    height: 100%;
+    padding: 10%;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.menu_h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.menu_text {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 3%;
+    width: 70%;
+    height: auto;
+    border-radius: 14px;
+    border: 3px solid var(--colorViolet);
+}
+
+.menu-logo {
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background: url(/казик.webp);
+}
+.menu_btn {
+    margin-top: 15px;
+    width: 200px;
+    height: 60px;
+    border-radius: 50px;
+    border: 2px solid var(--colorViolet);
+    font-size: 24px;
+    background: none;
+    transition: all 0.3s ease 0s;
+
+    &:hover {
+        transform: translateY(-3px);
+        color: var(--colorVioletLite);
+        background: rgba(0, 0, 0, 0.5);
+    }
+
+    &:active {
+        transform: translateY(0px);
+    }
+}

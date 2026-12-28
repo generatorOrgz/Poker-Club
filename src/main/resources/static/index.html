@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokerClub — Управление клубом</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/header.css">
+    <link rel="stylesheet" href="/menu.css">
+    <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+    <div class="header_section">
+        <div class="header_container">
+                <div class="header_wrap">
+                    <a href="#"><img src ="/fdf.jpg" class="img_header"></a>
+                </div>
+                <nav class ="header_nav">
+                    <a href ="#redact" class ="link header_link">Редактирование</a>
+                    <a href ="#contacts" class ="link header_link">Контакты</a>
+                </nav>
+        </div>
+    </div>
+
+    <div class="menu_section">
+        <div class="menu_container">
+           <div class="menu_text">
+                <h1 class=" menu_h1">
+                    Добро пожаловать в <span class="text_red">PokerClub</span>
+                </h1>
+                <h2>Это вэб приложение для управления вашей базой данных покерного клуба. Ниже вы можете добавлять игроков, столы и турниры.
+                </h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="nav-container" id="redact">
+            <button class="nav-button active" data-section="players">Игроки</button>
+            <button class="nav-button" data-section="tournaments">Турниры</button>
+            <button class="nav-button" data-section="tables">Столы</button>
+            <button class="nav-button" data-section="registrations">Регистрации</button>
+        </div>
+
+        <main class="container">
+            <section id="players" class="section active">
+                <h2>Игроки</h2>
+                <form id="player-form">
+                    <input id="player-name" type="text" placeholder="Имя игрока" required>
+                    <input id="player-age" type="number" placeholder="Возраст" min="18" required>
+                    <button type="submit">Добавить игрока</button>
+                </form>
+                <div id="players-list"></div>
+            </section>
+
+            <section id="tournaments" class="section">
+                <h2>Турниры</h2>
+                <form id="tournament-form">
+                    <input id="tournament-name" type="text" placeholder="Название турнира" required>
+                    <input id="tournament-time" type="datetime-local" required>
+                    <input id="tournament-capacity" type="number" placeholder="Количество мест" min="5" required>
+                    <button type="submit">Создать турнир</button>
+                </form>
+                <div id="tournaments-list"></div>
+            </section>
+
+            <section id="tables" class="section">
+                <h2>Столы</h2>
+                <form id="table-form">
+                    <input id="table-number" type="number" placeholder="Номер стола" min="1" max="10" required>
+                    <input id="table-capacity" type="number" placeholder="Вместимость" min="4" required>
+                    <button type="submit">Добавить стол</button>
+                </form>
+                <div id="tables-list"></div>
+            </section>
+
+            <section id="registrations" class="section">
+                <h2>Регистрации на турниры</h2>
+                <form id="registration-form">
+                    <input id="registration-player" type="number" placeholder="ID игрока" min="1" required>
+                    <input id="registration-tournament" type="number" placeholder="ID турнира" min="1" required>
+                    <button type="submit">Зарегистрировать</button>
+                </form>
+                <div id="registrations-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <footer id="contacts" class="footer">
+        <div class="footer_container">
+            <nav class="footer_nav">
+                <div class="footer_link"><div class="footer_link_img footer_img1"></div><a href="mailto:shkedovski@mail.ru" class="link">shkedovski@mail.ru</a></div>
+                <div class="footer_link"><div class="footer_link_img footer_img2"></div><a href="https://github.com/generatorOrgz" class="link">GeneratorOrgz</a></div>
+            </nav>
+            <a href="#"><div class="footer_img"></div></a>
+        </div>
+    </footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
