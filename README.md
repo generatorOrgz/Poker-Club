@@ -1,6 +1,6 @@
 # PokerClub ФНВ
 
-Вторая аттестация: использовал Java 23, Maven, PostgreSQL, JDBC, JUnit 5
+Третья аттестация: использовал Java 23, Maven, PostgreSQL, JDBC, JUnit 5, html, css и js
 
 
 ## Настройка PostgreSQL
@@ -21,6 +21,19 @@
 
 ## Запуск приложения
 
+Запуск через Maven
+
+В корневой директории проекта выполните:
+
+mvn clean install
+
+Для запуска Spring Boot приложения:
+
+mvn spring-boot:run
+
+После запуска веб-интерфейс будет доступен по адресу:
+
+http://localhost:8080/
 ### Режим PostgreSQL
 
 По умолчанию приложение использует PostgreSQL.

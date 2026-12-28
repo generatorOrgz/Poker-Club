@@ -111,15 +111,15 @@ public class PokerClubService {
                         new IllegalArgumentException("Турнир не найден"));
     }
 
-    public void changeTournamentStatus(Long id, TournamentStatus status) {
-        if (status == null) {
-            throw new IllegalArgumentException("Статус не должен быть пустым");
-        }
+        public void changeTournamentStatus(Long id, TournamentStatus status) {
+            if (status == null) {
+                throw new IllegalArgumentException("Статус не должен быть пустым");
+            }
 
-        Tournament tournament = getTournamentById(id);
-        tournament.setStatus(status);
-        tournamentRepository.save(tournament);
-    }
+            Tournament tournament = getTournamentById(id);
+            tournament.setStatus(status);
+            tournamentRepository.save(tournament);
+        }
 
 
     public Table addPokerTable(int number, int capacity) {
